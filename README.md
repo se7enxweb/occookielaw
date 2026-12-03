@@ -57,3 +57,5 @@ Exclude[]=content/edit/*
 
 ## TODO
 * traduzioni dei testi di default in occookielaw/classes/occookielaw.php
+
+**Official status:** Officially Approved for Exponential 6.
