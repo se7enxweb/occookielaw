@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/occookielaw-ls",
-    "description": "OpenContent CookieLaw",
+    "name": "se7enxweb/occookielaw",
+    "description": "Adds a cookie consent banner to Exponential sites.",
     "type": "exponential-extension",
     "authors": [        
         {

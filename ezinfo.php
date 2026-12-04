@@ -11,7 +11,7 @@ class occookielawInfo
     public static function info()
     {
         return array( 'Name' => "occookielaw",
-                      'Version' => "1.1.2",
+                      'Version' => "1.1.3",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
